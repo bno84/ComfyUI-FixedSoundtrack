@@ -51,6 +51,11 @@ jobs:
         run: ruff check . --select S102,S307,E702
       - name: Lint
         run: ruff check . --select E9,F
+      - uses: actions/setup-node@v7
+        with:
+          node-version: "22"
+      - name: Widget tests
+        run: node --test tests/*.mjs
 
   comfyui:
     timeout-minutes: 15
@@ -92,7 +97,8 @@ jobs:
           --pack ComfyUI-FixedSoundtrack --cnr-id comfyui-fixedsoundtrack
           --dependency comfyui-minimax-h3-continuation=ComfyUI-Minimax-H3-Continuation
           --dependency comfyui-videofinish=ComfyUI-VideoFinish
-          --node H3AudioTimelineSlice --node VideoFinishSaveVideo
+          --node H3AudioTimelineSlice --node H3LoopWindow --node FixedSoundtrackLoop
+          --node VideoFinishSaveVideo
           --workflow "pack/example_workflows/FixedSoundtrack - H3 Ref2VA 3 clips.json"
 
   publish:
