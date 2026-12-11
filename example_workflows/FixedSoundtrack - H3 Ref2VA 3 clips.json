@@ -471,10 +471,10 @@
         "ver": "0.38.0"
       },
       "widgets_values": [
-        "## START HERE\n\n**Three Ref2VA clips · latent continuation · fixed soundtrack**\n\nLoad your song and two references per clip, then write each clip's prompt. Connect more IMAGE sockets on a clip for more references, or pipe one image loader into several clips.\n\n**Durations are in frames** at fixed 24 fps. Clip 1: 5 + 17n (124 ≈ 5.17 s). Clips 2/3: NEW frames, multiples of 17 (119 ≈ 4.96 s each). Overlap is hidden and adds no output duration. Default total: 362 frames ≈ 15.08 s.\n\nThe song is trimmed to the planned duration, encoded once, and frozen while each clip samples video. Short songs fail with a clear error. The output muxes the original song by default; see Output controls.\n\nOne shared seed: clip N samples with seed + N − 1.\n\nModels: [DaSiWa MiniMax H3 Hybrid v4 Turbo](https://civitai.com/models/2877206?modelVersionId=3392061) (INT8, 4 steps, res_multistep/sgm_uniform, shifts 7/4, CFG-free BasicGuider) in diffusion_models. Text encoder and VAEs: [Comfy-Org/MiniMax-H3](https://huggingface.co/Comfy-Org/MiniMax-H3). For other H3 checkpoints, adjust steps, sampler and shifts.\n\nAttention defaults to Comfy Kitchen (INT8, Nvidia and AMD only); choose PyTorch attention elsewhere.\n\nRequires ComfyUI-Minimax-H3-Continuation 0.6.3 or newer, installed from Git."
+        "## START HERE\n\n**Three Ref2VA clips · latent continuation · fixed soundtrack**\n\nLoad your song and two references per clip, then write each clip's prompt. Connect more IMAGE sockets on a clip for more references, or pipe one image loader into several clips.\n\n**Durations are in frames** at fixed 24 fps. Clip 1: 5 + 17n (124 ≈ 5.17 s). Clips 2/3: NEW frames, multiples of 17 (119 ≈ 4.96 s each). Overlap is hidden and adds no output duration. Default total: 362 frames ≈ 15.08 s.\n\nThe song is trimmed to the planned duration, encoded once, and frozen while each clip samples video. Short songs fail with a clear error. The output muxes the original song by default; see Output controls.\n\nOne shared seed: clip N samples with seed + N − 1.\n\nModels: [DaSiWa GXS v5 Turbo MiniMax H3](https://civitai.com/models/2877206?modelVersionId=3457969) (INT8, 6 steps, res_multistep/sgm_uniform, shifts 7/4, CFG-free BasicGuider) in diffusion_models. Text encoder and VAEs: [Comfy-Org/MiniMax-H3](https://huggingface.co/Comfy-Org/MiniMax-H3). For other H3 checkpoints, adjust steps, sampler and shifts.\n\nAttention defaults to Comfy Kitchen (INT8, Nvidia and AMD only); choose PyTorch attention elsewhere.\n\nRequires ComfyUI-Minimax-H3-Continuation 0.6.3 or newer, installed from Git."
       ],
       "widgets_values_named": {
-        "text": "## START HERE\n\n**Three Ref2VA clips · latent continuation · fixed soundtrack**\n\nLoad your song and two references per clip, then write each clip's prompt. Connect more IMAGE sockets on a clip for more references, or pipe one image loader into several clips.\n\n**Durations are in frames** at fixed 24 fps. Clip 1: 5 + 17n (124 ≈ 5.17 s). Clips 2/3: NEW frames, multiples of 17 (119 ≈ 4.96 s each). Overlap is hidden and adds no output duration. Default total: 362 frames ≈ 15.08 s.\n\nThe song is trimmed to the planned duration, encoded once, and frozen while each clip samples video. Short songs fail with a clear error. The output muxes the original song by default; see Output controls.\n\nOne shared seed: clip N samples with seed + N − 1.\n\nModels: [DaSiWa MiniMax H3 Hybrid v4 Turbo](https://civitai.com/models/2877206?modelVersionId=3392061) (INT8, 4 steps, res_multistep/sgm_uniform, shifts 7/4, CFG-free BasicGuider) in diffusion_models. Text encoder and VAEs: [Comfy-Org/MiniMax-H3](https://huggingface.co/Comfy-Org/MiniMax-H3). For other H3 checkpoints, adjust steps, sampler and shifts.\n\nAttention defaults to Comfy Kitchen (INT8, Nvidia and AMD only); choose PyTorch attention elsewhere.\n\nRequires ComfyUI-Minimax-H3-Continuation 0.6.3 or newer, installed from Git."
+        "text": "## START HERE\n\n**Three Ref2VA clips · latent continuation · fixed soundtrack**\n\nLoad your song and two references per clip, then write each clip's prompt. Connect more IMAGE sockets on a clip for more references, or pipe one image loader into several clips.\n\n**Durations are in frames** at fixed 24 fps. Clip 1: 5 + 17n (124 ≈ 5.17 s). Clips 2/3: NEW frames, multiples of 17 (119 ≈ 4.96 s each). Overlap is hidden and adds no output duration. Default total: 362 frames ≈ 15.08 s.\n\nThe song is trimmed to the planned duration, encoded once, and frozen while each clip samples video. Short songs fail with a clear error. The output muxes the original song by default; see Output controls.\n\nOne shared seed: clip N samples with seed + N − 1.\n\nModels: [DaSiWa GXS v5 Turbo MiniMax H3](https://civitai.com/models/2877206?modelVersionId=3457969) (INT8, 6 steps, res_multistep/sgm_uniform, shifts 7/4, CFG-free BasicGuider) in diffusion_models. Text encoder and VAEs: [Comfy-Org/MiniMax-H3](https://huggingface.co/Comfy-Org/MiniMax-H3). For other H3 checkpoints, adjust steps, sampler and shifts.\n\nAttention defaults to Comfy Kitchen (INT8, Nvidia and AMD only); choose PyTorch attention elsewhere.\n\nRequires ComfyUI-Minimax-H3-Continuation 0.6.3 or newer, installed from Git."
       },
       "color": "#432",
       "bgcolor": "#653"
@@ -1311,7 +1311,7 @@
       },
       "widgets_values": [
         60,
-        "minimax-h3/DasiwaMinimaxH3_dasiwaHybridV4Turbo_int8.safetensors",
+        "minimax-h3/dasiwa_minimax_h3_ref2va_v5xs_pruned_graviton_turbo_int8_row-wise_convrot_runtime_mixed.safetensors",
         "default",
         "minimax-h3/qwen3vl_32b_minimax_h3_nvfp4_awq.safetensors",
         "default",
@@ -1326,12 +1326,12 @@
         0,
         "res_multistep",
         "sgm_uniform",
-        4,
+        6,
         1
       ],
       "widgets_values_named": {
         "duration": 60,
-        "diffusion_model": "minimax-h3/DasiwaMinimaxH3_dasiwaHybridV4Turbo_int8.safetensors",
+        "diffusion_model": "minimax-h3/dasiwa_minimax_h3_ref2va_v5xs_pruned_graviton_turbo_int8_row-wise_convrot_runtime_mixed.safetensors",
         "weight_dtype": "default",
         "text_vision_encoder": "minimax-h3/qwen3vl_32b_minimax_h3_nvfp4_awq.safetensors",
         "text_encoder_device": "default",
@@ -1346,7 +1346,7 @@
         "song_offset_seconds": 0,
         "sampler": "res_multistep",
         "scheduler": "sgm_uniform",
-        "steps": 4,
+        "steps": 6,
         "denoise": 1
       }
     }
@@ -8244,18 +8244,18 @@
                 ]
               }
             ],
-            "title": "Shared H3 model · DaSiWa Hybrid v4 Turbo",
+            "title": "Shared H3 model · DaSiWa GXS v5 Turbo",
             "properties": {
               "Node name for S&R": "UNETLoader",
               "cnr_id": "comfy-core",
               "ver": "0.38.0"
             },
             "widgets_values": [
-              "minimax-h3/DasiwaMinimaxH3_dasiwaHybridV4Turbo_int8.safetensors",
+              "minimax-h3/dasiwa_minimax_h3_ref2va_v5xs_pruned_graviton_turbo_int8_row-wise_convrot_runtime_mixed.safetensors",
               "default"
             ],
             "widgets_values_named": {
-              "unet_name": "minimax-h3/DasiwaMinimaxH3_dasiwaHybridV4Turbo_int8.safetensors",
+              "unet_name": "minimax-h3/dasiwa_minimax_h3_ref2va_v5xs_pruned_graviton_turbo_int8_row-wise_convrot_runtime_mixed.safetensors",
               "weight_dtype": "default"
             }
           },
@@ -8824,12 +8824,12 @@
             },
             "widgets_values": [
               "sgm_uniform",
-              4,
+              6,
               1
             ],
             "widgets_values_named": {
               "scheduler": "sgm_uniform",
-              "steps": 4,
+              "steps": 6,
               "denoise": 1
             }
           },
